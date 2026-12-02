@@ -1,0 +1,167 @@
+*************************************************************************
+ Global Reaction Route Mapping (GRRM) Program,                           
+     Produced by Satoshi Maeda, Yu Harabuchi, Yosuke Sumiya,             
+                 Makito Takagi, Kimichi Suzuki, Kanami Sugiyama,         
+                 Yuriko Ono, Miho Hatanaka, Yuto Osada,                  
+                 Tetsuya Taketsugu, Keiji Morokuma, Koichi Ohno,         
+                                  (Version 23, Release: January 23, 2023)
+*************************************************************************
+ MIN: Minimum-point optimization                                  (by SM)
+      using the interface with the GAUSSIAN program               (by SM)
+*************************************************************************
+
+frWeight =    1.000000000000	   1.000000000000	   1.000000000000
+
+OPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTO
+
+# ITR. 0
+C 	   0.000809926879	  -0.016332410282	  -0.529272392494
+S 	   0.004254161184	   0.102078675645	   0.669833620115
+           Item        	           Value 	        Threshold
+           ENERGY      	-435.982424728313	                          (   0.000000000000 :    0.000000000000)
+           Spin(**2)   	   0.000000000000
+           LAMDA       	  -1.092844986157
+           TRUST RADII 	   0.100000000000
+           STEP RADII  	   0.100000013944
+  Maximum  Force       	   2.562560040504	   0.000060000000
+  RMS      Force       	   2.562560040504	   0.000040000000
+  Maximum  Displacement	   0.070368135504	   0.000300000000
+  RMS      Displacement	   0.040824834739	   0.000200000000
+NORMAL MODE EIGENVALUE : N_MODE = 1
+  6.083054016
+
+# ITR. 1
+C 	   0.000607806013	  -0.023281226527	  -0.599640527998
+S 	   0.004456282050	   0.109027491890	   0.740201755619
+           Item        	           Value 	        Threshold
+           ENERGY      	-436.150948507701	                          (   0.000000000000 :    0.000000000000)
+           Spin(**2)   	   0.000000000000
+           LAMDA       	  -0.060742037783
+           TRUST RADII 	   0.300000041832
+           STEP RADII  	   0.061638248365
+  Maximum  Force       	   0.985464260336	   0.000060000000
+  RMS      Force       	   0.985464260336	   0.000040000000
+  Maximum  Displacement	   0.043373680084	   0.000300000000
+  RMS      Displacement	   0.025163709522	   0.000200000000
+NORMAL MODE EIGENVALUE : N_MODE = 1
+  4.416318001
+
+# ITR. 2
+C 	   0.000483222269	  -0.027564354545	  -0.643014208082
+S 	   0.004580865794	   0.113310619908	   0.783575435703
+           Item        	           Value 	        Threshold
+           ENERGY      	-436.193498609354	                          (   0.000000000000 :    0.000000000000)
+           Spin(**2)   	   0.000000000000
+           LAMDA       	  -0.020977933739
+           TRUST RADII 	   0.184914745094
+           STEP RADII  	   0.048252645028
+  Maximum  Force       	   0.434740897875	   0.000060000000
+  RMS      Force       	   0.434740897875	   0.000040000000
+  Maximum  Displacement	   0.033954481903	   0.000300000000
+  RMS      Displacement	   0.019699059843	   0.000200000000
+NORMAL MODE EIGENVALUE : N_MODE = 1
+  2.501989831
+
+# ITR. 3
+C 	   0.000385693618	  -0.030917341714	  -0.676968689985
+S 	   0.004678394445	   0.116663607077	   0.817529917606
+           Item        	           Value 	        Threshold
+           ENERGY      	-436.207059691244	                          (   0.000000000000 :    0.000000000000)
+           Spin(**2)   	   0.000000000000
+           LAMDA       	  -0.003451332223
+           TRUST RADII 	   0.144757935085
+           STEP RADII  	   0.023920454297
+  Maximum  Force       	   0.144284028537	   0.000060000000
+  RMS      Force       	   0.144284028537	   0.000040000000
+  Maximum  Displacement	   0.016832375346	   0.000300000000
+  RMS      Displacement	   0.009765484574	   0.000200000000
+NORMAL MODE EIGENVALUE : N_MODE = 1
+  1.685632343
+
+# ITR. 4
+C 	   0.000337345395	  -0.032579529896	  -0.693801065331
+S 	   0.004726742668	   0.118325795259	   0.834362292952
+           Item        	           Value 	        Threshold
+           ENERGY      	-436.209157874131	                          (   0.000000000000 :    0.000000000000)
+           Spin(**2)   	   0.000000000000
+           LAMDA       	  -0.000258407156
+           TRUST RADII 	   0.071761362892
+           STEP RADII  	   0.007505701595
+  Maximum  Force       	   0.034465511599	   0.000060000000
+  RMS      Force       	   0.034465511599	   0.000040000000
+  Maximum  Displacement	   0.005281621533	   0.000300000000
+  RMS      Displacement	   0.003064189845	   0.000200000000
+NORMAL MODE EIGENVALUE : N_MODE = 1
+  1.285607743
+
+# ITR. 5
+C 	   0.000322174808	  -0.033101087235	  -0.699082686864
+S 	   0.004741913255	   0.118847352598	   0.839643914485
+           Item        	           Value 	        Threshold
+           ENERGY      	-436.209300909606	                          (   0.000000000000 :    0.000000000000)
+           Spin(**2)   	   0.000000000000
+           LAMDA       	  -0.000003985704
+           TRUST RADII 	   0.022517104786
+           STEP RADII  	   0.000969495973
+  Maximum  Force       	   0.003942595794	   0.000060000000
+  RMS      Force       	   0.003942595794	   0.000040000000
+  Maximum  Displacement	   0.000682216145	   0.000300000000
+  RMS      Displacement	   0.000395795074	   0.000200000000
+NORMAL MODE EIGENVALUE : N_MODE = 1
+  1.138772715
+
+# ITR. 6
+C 	   0.000320215255	  -0.033168455719	  -0.699764903009
+S 	   0.004743872808	   0.118914721082	   0.840326130630
+           Item        	           Value 	        Threshold
+           ENERGY      	-436.209302880215	                          (   0.000000000000 :    0.000000000000)
+           Spin(**2)   	   0.000000000000
+           LAMDA       	  -0.000000000000
+           TRUST RADII 	   0.010000000000
+           STEP RADII  	   0.000032373421
+  Maximum  Force       	   0.000127397156	   0.000060000000
+  RMS      Force       	   0.000127397156	   0.000040000000
+  Maximum  Displacement	   0.000022780569	   0.000300000000
+  RMS      Displacement	   0.000013216394	   0.000200000000
+NORMAL MODE EIGENVALUE : N_MODE = 1
+  1.101979393
+
+# ITR. 7
+C 	   0.000320149822	  -0.033170705288	  -0.699787683578
+S 	   0.004743938241	   0.118916970651	   0.840348911199
+           Item        	           Value 	        Threshold
+           ENERGY      	-436.209302882285	                          (   0.000000000000 :    0.000000000000)
+           Spin(**2)   	   0.000000000000
+           LAMDA       	  -0.000000000000
+           TRUST RADII 	   0.010000000000
+           STEP RADII  	   0.000000123295
+  Maximum  Force       	   0.000000483355	   0.000060000000
+  RMS      Force       	   0.000000483355	   0.000040000000
+  Maximum  Displacement	   0.000000086761	   0.024826459844
+  RMS      Displacement	   0.000000050335	   0.016550973229
+NORMAL MODE EIGENVALUE : N_MODE = 1
+  1.097798407
+
+=========================================================================
+Optimized structure, SYMMETRY = Cooh
+C 	   0.000320149822	  -0.033170705288	  -0.699787683578
+S 	   0.004743938241	   0.118916970651	   0.840348911199
+ENERGY    = -436.209302882285
+Spin(**2) =    0.000000000000
+GRADIENT VECTOR
+  -0.000000109317
+   0.000000624820
+   0.000000120358
+   0.000000109317
+  -0.000000624820
+  -0.000000120358
+
+Stationary point was found
+OPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTOPTO
+
+Normal termination of the GRRM Program Ver. 23-3123 at Hokkaido Univ.....
+NUMBER OF SINGLE POINT CALCULATIONS : 0
+NUMBER OF FORCE CALCULATIONS        : 7
+NUMBER OF HESSIAN CALCULATIONS      : 1
+NUMBER OF MICROITERATIONS           : 0
+TOTAL ELAPSED TIME                  : 23.0 SEC.

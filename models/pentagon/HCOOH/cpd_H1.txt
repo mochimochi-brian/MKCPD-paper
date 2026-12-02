@@ -1,0 +1,10 @@
+! Type: Cech
+! DivisionMode: EqualDivision
+! NumRungs: 12
+! Left: 0.2
+! Right: 12
+! Squared: 0
+! Thresholds:
+! HeaderEnd:
+-1 -1 9 12 1
+-1 -1 10 11 1

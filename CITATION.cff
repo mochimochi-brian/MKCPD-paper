@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "Please cite this software using the metadata below. The license field applies to the software. See NOTICE.md for third-party notices and the scope for data and figures."
+title: "MKCPD"
+type: software
+version: "paper-v2.1"
+license: GPL-3.0-or-later
+url: "https://github.com/mochimochi-brian/MKCPD-paper/releases/tag/paper-v2.1"
+authors:
+  - family-names: "Murayama"
+    given-names: "Burai"
+repository-code: "https://github.com/mochimochi-brian/MKCPD-paper"
+abstract: "Model graphs, molecular data and scripts to compute and draw connected persistence diagrams of the triangle and pentagon models, HCOOH and HCOSH."
+references:
+  - type: article
+    title: "G-RMSD: Root Mean Square Deviation Based Method for Three-Dimensional Molecular Similarity Determination"
+    authors:
+      - family-names: "Fukutani"
+        given-names: "Tomonori"
+      - family-names: "Miyazawa"
+        given-names: "Kohei"
+      - family-names: "Iwata"
+        given-names: "Satoru"
+      - family-names: "Satoh"
+        given-names: "Hiroko"
+    journal: "Bulletin of the Chemical Society of Japan"
+    year: 2021
+    volume: 94
+    issue: 2
+    start: 655
+    end: 665
+    doi: "10.1246/bcsj.20200258"
+  - type: software
+    title: "RuCPD"
+    authors:
+      - family-names: "Nakashima"
+        given-names: "Ken"
+      - family-names: "Obayashi"
+        given-names: "Ippei"
+    repository-code: "https://bitbucket.org/tda-homcloud/rucpd"
+    commit: "119ee17f53e83c9d94629e3f3229ac196365600e"
+  - type: software
+    title: "HomCloud"
+    authors:
+      - family-names: "Obayashi"
+        given-names: "Ippei"
+    version: "4.0.0"
+    url: "https://homcloud.dev/en/"

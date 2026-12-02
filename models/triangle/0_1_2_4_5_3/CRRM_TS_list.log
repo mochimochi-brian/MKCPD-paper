@@ -1,0 +1,14 @@
+# Geometry of TS 0,
+TEST
+Energy = 3
+CONNECTION : 0 - 1
+
+# Geometry of TS 1,
+TEST
+Energy = 4
+CONNECTION : 0 - 2
+
+# Geometry of TS 2
+TEST
+Energy = 5
+CONNECTION : 1 - 2

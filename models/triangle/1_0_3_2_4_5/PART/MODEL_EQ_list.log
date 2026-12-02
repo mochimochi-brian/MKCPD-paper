@@ -1,0 +1,7 @@
+# Geometry of EQ 0, SYMMETRY = X
+TEST
+Energy = 0
+
+# Geometry of EQ 1, SYMMETRY = X
+TEST
+Energy = 3

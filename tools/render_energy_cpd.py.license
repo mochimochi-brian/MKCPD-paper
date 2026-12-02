@@ -1,0 +1,6 @@
+SPDX-License-Identifier: GPL-3.0-or-later
+SPDX-FileCopyrightText: 2024 Ippei Obayashi and Ken Nakashima (upstream RuCPD visualizer)
+SPDX-FileCopyrightText: 2025-2026 Burai Murayama (MKCPD modifications)
+
+The Python port was present by 2025-09-04. Burai Murayama adapted the energy axis and infinity row on 2026-10-09.
+Upstream attribution recorded 2026-12-03. See LICENSE and LICENSES/RuCPD-NOTICE.txt.

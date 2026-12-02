@@ -1,0 +1,29 @@
+# Geometry of TS 3,
+TEST
+Energy = 3
+CONNECTION : 1 - 0
+
+# Geometry of TS 4,
+TEST
+Energy = 4
+CONNECTION : 2 - 0
+
+# Geometry of TS 7,
+TEST
+Energy = 7
+CONNECTION : 6 - 1
+
+# Geometry of TS 8,
+TEST
+Energy = 8
+CONNECTION : 5 - 2
+
+# Geometry of TS 9,
+TEST
+Energy = 9
+CONNECTION : 5 - 6
+
+# Geometry of TS 10,
+TEST
+Energy = 10
+CONNECTION : 6 - 0

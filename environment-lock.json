@@ -1,0 +1,33 @@
+{
+  "rucpd": {
+    "sha256": "8370187ed90641e3129bd14c0282974432d71c6c9bed8009206444a11433e662",
+    "profile": "pinned-source rebuild validated against owner-selected later binary",
+    "source_build_provenance": "119ee17f53e83c9d94629e3f3229ac196365600e; Rust 1.80.0; Cargo.lock; all 52 cPD outputs byte-identical to selected reference binary",
+    "reference_binary_sha256": "6aa7e6e31909fab113ac01a74943c4ff289ff428c1f94d97548444f6d5318a38",
+    "source_url": "https://bitbucket.org/tda-homcloud/rucpd.git",
+    "source_commit": "119ee17f53e83c9d94629e3f3229ac196365600e",
+    "submodules": {
+      "external_projects/fzz": "b4a076c33d4bfd8a2af06f1389429ad538c225e2",
+      "external_projects/phat": "ca9dc645221dcdf42ecf7bb171983b6a819a468d",
+      "external_projects/eigen": "3147391d946bb4b6c68edd901f2add6ac1f31f8c"
+    }
+  },
+  "python": "3.9.25",
+  "packages": {
+    "homcloud": "4.0.0",
+    "numpy": "1.25.2",
+    "scipy": "1.10.1",
+    "matplotlib": "3.7.2",
+    "networkx": "2.8.8",
+    "Pillow": "9.4.0"
+  },
+  "platform": {
+    "os": "Ubuntu 24.04.5",
+    "arch": "x86_64",
+    "cxx": "GCC 13.3.0",
+    "rustc": "1.80.0",
+    "cargo": "1.80.0",
+    "matplotlib_freetype": "2.6.1",
+    "full_python_requirements": "requirements-clean.txt"
+  }
+}

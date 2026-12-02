@@ -1,0 +1,4 @@
+# Validated with Python 3.11.3; scientific dependencies remain in requirements-clean.txt.
+matplotlib==3.10.3
+numpy==1.26.4
+Pillow==9.4.0

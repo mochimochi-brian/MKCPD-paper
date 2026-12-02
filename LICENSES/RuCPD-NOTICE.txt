@@ -1,0 +1,31 @@
+RuCPD - A connected PD computation software
+Copyright (C) 2024 Ippei Obayashi and Ken Nakashima
+
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+====
+
+RuCPD depends on the following software and the distribution has some of them.
+The software is independent from RuCPD and it has its own authorship and license term.
+See external_projects in rucpd-cech and rucpd-cpd to see the details of the licenses.
+
+* rucpd-cech:
+  * CGAL: https://www.cgal.org/
+  * GUDHI: https://gudhi.inria.fr/index.html
+  * Eigen: http://eigen.tuxfamily.org/
+
+* rucpd-cpd:
+  * fzz: https://arxiv.org/pdf/2204.11080.pdf
+  * PHAT: https://www.sciencedirect.com/science/article/pii/S0747717116300098

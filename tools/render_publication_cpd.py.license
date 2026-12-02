@@ -1,0 +1,6 @@
+SPDX-License-Identifier: GPL-3.0-or-later
+SPDX-FileCopyrightText: 2024 Ippei Obayashi and Ken Nakashima (upstream RuCPD visualizer)
+SPDX-FileCopyrightText: 2026 Burai Murayama (MKCPD modifications)
+
+Burai Murayama added manuscript plotting on 2026-10-20 and updated the palette and model figure sizes on 2026-11-09.
+Upstream attribution recorded 2026-12-03. See LICENSE and LICENSES/RuCPD-NOTICE.txt.
